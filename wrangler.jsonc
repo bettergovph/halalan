@@ -1,0 +1,11 @@
+{
+  "name": "bettergov-halalan",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "halalan.bettergov.ph", "custom_domain": true }
+  ]
+}
