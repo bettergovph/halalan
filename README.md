@@ -48,3 +48,16 @@ The poster templates, shared stylesheet and source illustrations are in `artwork
 ## Deploy
 
 The `bettergov-halalan` Cloudflare Worker serves the static build from `dist/`. The custom domain is configured in `wrangler.jsonc`. With authorized Wrangler credentials, use `npm run deploy` and verify the release with `BASE_URL=https://halalan.bettergov.ph/ npm test`. Keep credentials outside the repository.
+
+## License
+
+Halalan follows [BetterGov.ph’s licensing approach](https://github.com/bettergovph/bettergov#license).
+
+- **Software** is available under the [MIT License](LICENSE). This includes application code, styles, tests and the poster generation scripts.
+- **Original content** is available under [CC BY-NC-ND 4.0](LICENSE-CONTENT). This covers the guide text, examples, translations, illustrations and posters, including text stored in code and templates.
+
+You may print and share unchanged copies of the guide and posters for noncommercial purposes. Credit BetterGov.ph and include a link to the license. For example, use “[Halalan 2028](https://halalan.bettergov.ph/) by BetterGov.ph contributors, [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).”
+
+You may also share proposed edits to the content in GitHub forks and pull requests solely to contribute to Halalan.
+
+The BetterGov.ph name and logos are reserved. You may keep them on the original posters when sharing them under the terms above. Third-party material and linked records retain their own terms. See the [third-party notices](THIRD-PARTY-NOTICES.txt) for React, Lucide and Inter.
